@@ -1,0 +1,14 @@
+C:\Users\Micheal H\source\repos\TicketPriceCalculator\bin\Debug\net10.0\TicketPriceCalculator.exe
+C:\Users\Micheal H\source\repos\TicketPriceCalculator\bin\Debug\net10.0\TicketPriceCalculator.deps.json
+C:\Users\Micheal H\source\repos\TicketPriceCalculator\bin\Debug\net10.0\TicketPriceCalculator.runtimeconfig.json
+C:\Users\Micheal H\source\repos\TicketPriceCalculator\bin\Debug\net10.0\TicketPriceCalculator.dll
+C:\Users\Micheal H\source\repos\TicketPriceCalculator\bin\Debug\net10.0\TicketPriceCalculator.pdb
+C:\Users\Micheal H\source\repos\TicketPriceCalculator\obj\Debug\net10.0\TicketPriceCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Micheal H\source\repos\TicketPriceCalculator\obj\Debug\net10.0\TicketPriceCalculator.AssemblyInfoInputs.cache
+C:\Users\Micheal H\source\repos\TicketPriceCalculator\obj\Debug\net10.0\TicketPriceCalculator.AssemblyInfo.cs
+C:\Users\Micheal H\source\repos\TicketPriceCalculator\obj\Debug\net10.0\TicketPriceCalculator.csproj.CoreCompileInputs.cache
+C:\Users\Micheal H\source\repos\TicketPriceCalculator\obj\Debug\net10.0\TicketPriceCalculator.dll
+C:\Users\Micheal H\source\repos\TicketPriceCalculator\obj\Debug\net10.0\refint\TicketPriceCalculator.dll
+C:\Users\Micheal H\source\repos\TicketPriceCalculator\obj\Debug\net10.0\TicketPriceCalculator.pdb
+C:\Users\Micheal H\source\repos\TicketPriceCalculator\obj\Debug\net10.0\TicketPriceCalculator.genruntimeconfig.cache
+C:\Users\Micheal H\source\repos\TicketPriceCalculator\obj\Debug\net10.0\ref\TicketPriceCalculator.dll
