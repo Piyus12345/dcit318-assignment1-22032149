@@ -1,0 +1,14 @@
+C:\Users\Micheal H\source\repos\GradeCalculatorApp\bin\Debug\net10.0\GradeCalculatorApp.exe
+C:\Users\Micheal H\source\repos\GradeCalculatorApp\bin\Debug\net10.0\GradeCalculatorApp.deps.json
+C:\Users\Micheal H\source\repos\GradeCalculatorApp\bin\Debug\net10.0\GradeCalculatorApp.runtimeconfig.json
+C:\Users\Micheal H\source\repos\GradeCalculatorApp\bin\Debug\net10.0\GradeCalculatorApp.dll
+C:\Users\Micheal H\source\repos\GradeCalculatorApp\bin\Debug\net10.0\GradeCalculatorApp.pdb
+C:\Users\Micheal H\source\repos\GradeCalculatorApp\obj\Debug\net10.0\GradeCalculatorApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Micheal H\source\repos\GradeCalculatorApp\obj\Debug\net10.0\GradeCalculatorApp.AssemblyInfoInputs.cache
+C:\Users\Micheal H\source\repos\GradeCalculatorApp\obj\Debug\net10.0\GradeCalculatorApp.AssemblyInfo.cs
+C:\Users\Micheal H\source\repos\GradeCalculatorApp\obj\Debug\net10.0\GradeCalculatorApp.csproj.CoreCompileInputs.cache
+C:\Users\Micheal H\source\repos\GradeCalculatorApp\obj\Debug\net10.0\GradeCalculatorApp.dll
+C:\Users\Micheal H\source\repos\GradeCalculatorApp\obj\Debug\net10.0\refint\GradeCalculatorApp.dll
+C:\Users\Micheal H\source\repos\GradeCalculatorApp\obj\Debug\net10.0\GradeCalculatorApp.pdb
+C:\Users\Micheal H\source\repos\GradeCalculatorApp\obj\Debug\net10.0\GradeCalculatorApp.genruntimeconfig.cache
+C:\Users\Micheal H\source\repos\GradeCalculatorApp\obj\Debug\net10.0\ref\GradeCalculatorApp.dll
